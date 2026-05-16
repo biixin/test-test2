@@ -1,0 +1,19 @@
+{
+  "name": "Fin GPS",
+  "short_name": "Fin GPS",
+  "description": "Calculadora financeira simples com instalação PWA e localização autorizada.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#155e75",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
